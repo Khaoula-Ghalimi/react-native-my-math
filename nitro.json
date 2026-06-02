@@ -1,0 +1,30 @@
+{
+  "$schema": "https://nitro.margelo.com/nitro.schema.json",
+  "cxxNamespace": [
+    "mymath"
+  ],
+  "ios": {
+    "iosModuleName": "MyMath"
+  },
+  "android": {
+    "androidNamespace": [
+      "mymath"
+    ],
+    "androidCxxLibName": "MyMath"
+  },
+  "autolinking": {
+    "MyMath": {
+      "ios": {
+        "language": "swift",
+        "implementationClassName": "HybridMyMath"
+      },
+      "android": {
+        "language": "kotlin",
+        "implementationClassName": "HybridMyMath"
+      }
+    }
+  },
+  "ignorePaths": [
+    "**/node_modules"
+  ]
+}
