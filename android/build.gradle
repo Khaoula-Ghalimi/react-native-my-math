@@ -139,7 +139,7 @@ dependencies {
   implementation project(":react-native-nitro-modules")
 
   implementation project(":react-native-vision-camera")
-  implementation("androidx.camera:camera-core:1.4.2")
+  implementation("androidx.camera:camera-core:1.6.1")
 
   implementation 'com.google.ai.edge.litert:litert:1.4.1'
   implementation 'com.google.ai.edge.litert:litert-gpu:1.4.1'
